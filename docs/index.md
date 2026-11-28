@@ -22,7 +22,9 @@ cross-cutting topics between the ESIP July and January meetings.
 
 In addition to monthly meetings, the committee will seek to establish interactive
 exercises, experiments, workshops, or similar activities, conducted as part of ESIP
-meetings, that increase the depth and reach of the committee's areas of focus.
+meetings, that increase the depth and reach of the committee's areas of focus. The
+activity for the January 2027 ESIP Meeting is a
+[multi-agency, AI-assisted data integration exercise](january-2027-exercise.md).
 
 ## Get involved
 

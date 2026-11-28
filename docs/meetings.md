@@ -15,7 +15,8 @@ themselves with something exciting and something frustrating in IT interoperabil
 The discussion settled on an exercise: participants each take an achievable but
 non-trivial cross-agency data question, spend about an hour on it with current data
 systems and AI tools, and report what was and was not possible in lightning talks,
-with plans and results kept on GitHub.
+with plans and results kept on GitHub. The draft plan is on the
+[January 2027 Exercise](january-2027-exercise.md) page.
 
 ## 2026-10-15
 
